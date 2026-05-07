@@ -1,0 +1,17 @@
+BACKTEST RF + RSI LSTM
+==========================
+
+Início: 2025-01-27 00:00:00
+Final: 2026-01-26 00:00:00
+
+Capital Inicial: R$1000.00
+Capital Final IA: R$1267.04
+Lucro IA: R$267.04
+Retorno IA: 26.70%
+
+Buy & Hold: R$865.45
+Retorno Buy & Hold: -13.46%
+
+Trades: 8
+Win Rate: 62.50%
+Max Drawdown: -17.97%

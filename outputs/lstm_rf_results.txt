@@ -1,0 +1,36 @@
+
+--- Threshold 0.5 ---
+              precision    recall  f1-score   support
+
+           0       0.97      0.97      0.97       413
+           1       0.33      0.35      0.34        20
+
+    accuracy                           0.94       433
+   macro avg       0.65      0.66      0.65       433
+weighted avg       0.94      0.94      0.94       433
+
+AUC: 0.7539951573849879
+
+--- Threshold 0.3 ---
+              precision    recall  f1-score   support
+
+           0       0.97      0.92      0.94       413
+           1       0.19      0.40      0.25        20
+
+    accuracy                           0.89       433
+   macro avg       0.58      0.66      0.60       433
+weighted avg       0.93      0.89      0.91       433
+
+AUC: 0.7539951573849879
+
+--- Threshold 0.2 ---
+              precision    recall  f1-score   support
+
+           0       0.97      0.90      0.93       413
+           1       0.17      0.45      0.25        20
+
+    accuracy                           0.88       433
+   macro avg       0.57      0.67      0.59       433
+weighted avg       0.93      0.88      0.90       433
+
+AUC: 0.7539951573849879
